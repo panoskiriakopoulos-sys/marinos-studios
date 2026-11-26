@@ -1,0 +1,17 @@
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: *
+Allow: /
+
+# TODO: add "Sitemap: https://<production-domain>/sitemap.xml" once the production
+# domain is confirmed and the sitemap is regenerated for it (English + Greek only).
